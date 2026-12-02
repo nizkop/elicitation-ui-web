@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Seite umgezogen</title>
+
+  <script>
+    const neuesZiel = "https://jmleson.github.io";
+
+    window.location.replace(
+      neuesZiel +
+      window.location.pathname +
+      window.location.search +
+      window.location.hash
+    );
+  </script>
+
+  <noscript>
+    <meta
+      http-equiv="refresh"
+      content="0; url=https://jmleson.github.io/"
+    >
+  </noscript>
+</head>
+<body>
+  <p>
+    Diese Seite ist umgezogen.
+    <a href="https://jmleson.github.io/">
+      Zur neuen Website
+    </a>
+  </p>
+</body>
+</html>
